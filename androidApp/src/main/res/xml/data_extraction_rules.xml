@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- offline tiles kept out of backups -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="appianway/offline.json" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="appianway/offline.json" />
+    </device-transfer>
+</data-extraction-rules>

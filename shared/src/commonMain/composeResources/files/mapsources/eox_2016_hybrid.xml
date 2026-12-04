@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Requires both EOX satellite and EOX/OSM/MapServer overlay attribution.
+     App must support customMultiLayerMapSource and PNG alpha compositing. -->
+<!-- <attribution> and <attributionUrl> are Appian Way's own additions to the format: the credit
+     each layer's provider asks for (here as EOX words it in the description of its tile service),
+     which the app shows in the corner of the map when the base map first comes up and keeps a
+     press away after that, and where that credit leads. -->
+<customMultiLayerMapSource>
+    <name>EOX 2016 Satellite with Labels</name>
+    <layers>
+        <customMapSource>
+            <name>EOX 2016 Satellite</name>
+            <minZoom>0</minZoom>
+            <maxZoom>14</maxZoom>
+            <tileType>jpg</tileType>
+            <coordinatesystem>EPSG:3857</coordinatesystem>
+            <url>https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{$z}/{$y}/{$x}.jpg</url>
+            <attribution>EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)</attribution>
+            <attributionUrl>https://cloudless.eox.at</attributionUrl>
+            <attributionUrl>https://creativecommons.org/licenses/by/4.0/</attributionUrl>
+        </customMapSource>
+        <customMapSource>
+            <name>EOX Bright Labels</name>
+            <minZoom>0</minZoom>
+            <maxZoom>14</maxZoom>
+            <tileType>png</tileType>
+            <coordinatesystem>EPSG:3857</coordinatesystem>
+            <url>https://tiles.maps.eox.at/wmts/1.0.0/overlay_bright_3857/default/g/{$z}/{$y}/{$x}.png</url>
+            <attribution>Overlay bright { Data © OpenStreetMap contributors, Rendering © EOX and MapServer }</attribution>
+            <attributionUrl>https://www.openstreetmap.org/copyright</attributionUrl>
+            <attributionUrl>https://maps.eox.at</attributionUrl>
+        </customMapSource>
+    </layers>
+</customMultiLayerMapSource>

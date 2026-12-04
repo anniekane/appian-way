@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- light surface color -->
+    <color name="window_background">#FBF1C7</color>
+    <!-- dark blue grey -->
+    <color name="launcher_background">#16171D</color>
+</resources>
